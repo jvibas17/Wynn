@@ -23,13 +23,13 @@
       "purpose": "any maskable"
     },
     {
-      "src": "https://images.unsplash.com/photo-1663425561986-3c67758d2c54?auto=format&fit=crop&w=192&h=192&q=80",
+      "src": "/images/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://images.unsplash.com/photo-1663425561986-3c67758d2c54?auto=format&fit=crop&w=512&h=512&q=80",
+      "src": "/images/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
@@ -37,13 +37,13 @@
   ],
   "screenshots": [
     {
-      "src": "https://images.unsplash.com/photo-1663425561986-3c67758d2c54?auto=format&fit=crop&w=1280&h=720&q=80",
+      "src": "/images/screenshot-wide.jpg",
       "sizes": "1280x720",
       "type": "image/jpeg",
       "form_factor": "wide"
     },
     {
-      "src": "https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?auto=format&fit=crop&w=750&h=1334&q=80",
+      "src": "/images/screenshot-narrow.jpg",
       "sizes": "750x1334",
       "type": "image/jpeg",
       "form_factor": "narrow"

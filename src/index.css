@@ -217,7 +217,7 @@
   }
 
   .cta-button {
-    @apply bg-royal-500 text-white px-6 sm:px-8 lg:px-10 py-3 sm:py-4 lg:py-5 rounded-full font-semibold
+    @apply bg-royal-600 text-white px-6 sm:px-8 lg:px-10 py-3 sm:py-4 lg:py-5 rounded-full font-semibold
     hover:bg-royal-400 transition-all duration-300 transform hover:scale-105
     flex items-center justify-center tracking-wide touch-manipulation;
     animation: float 4s ease-in-out infinite;

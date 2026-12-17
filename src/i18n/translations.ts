@@ -93,7 +93,7 @@ export const translations = {
     },
     stats: {
       tiers: 'Reward Tiers',
-      satisfaction: 'Guest Satisfaction'
+      directService: 'Direct 1-on-1 Service'
     },
     contact: {
       title: 'Begin Your VIP Journey',
@@ -312,7 +312,7 @@ export const translations = {
         link: 'Privacy Policy',
         disclaimer: 'Independent personal website of Winnie Lee. Not an official Wynn Resorts website.'
       },
-      scrollTopAria: 'Vegas VIP Host - Scroll to top',
+      scrollTopAria: 'Vegas VIP Host Winnie Lee - Scroll to top',
       toggleMenuAria: 'Toggle mobile menu',
       navAria: {
         services: 'VIP Services',
@@ -342,7 +342,7 @@ export const translations = {
       host: {
         years: 'Years of Excellence',
         rail: 'Wynn Las Vegas · VIP Host',
-        imageAlt: 'Las Vegas Strip at Night — Wynn VIP Host'
+        imageAlt: 'Wynn and Encore Las Vegas at night — Wynn VIP Host'
       },
       experienceImageAlt: 'Wynn Las Vegas Luxury Hotel Exterior - VIP Experience',
       breadcrumbBrand: 'Vegas VIP Host',
@@ -489,7 +489,7 @@ export const translations = {
     },
     stats: {
       tiers: '奖励等级',
-      satisfaction: '客人满意度'
+      directService: '一对一专属服务'
     },
     contact: {
       title: '开始您的VIP之旅',
@@ -708,7 +708,7 @@ export const translations = {
         link: '隐私政策',
         disclaimer: '李慧敏的独立个人网站，并非永利度假村官方网站。'
       },
-      scrollTopAria: 'Vegas VIP Host - 返回顶部',
+      scrollTopAria: 'Vegas VIP Host Winnie Lee - 返回顶部',
       toggleMenuAria: '打开或关闭菜单',
       navAria: {
         services: 'VIP服务',
@@ -738,7 +738,7 @@ export const translations = {
       host: {
         years: '年卓越服务',
         rail: '拉斯维加斯永利 · VIP主管',
-        imageAlt: '拉斯维加斯大道夜景 — 永利VIP主管'
+        imageAlt: '永利及永利皇宫拉斯维加斯夜景 — 永利VIP主管'
       },
       experienceImageAlt: '拉斯维加斯永利豪华酒店外观 - VIP体验',
       breadcrumbBrand: '拉斯维加斯VIP主管',
@@ -885,7 +885,7 @@ export const translations = {
     },
     stats: {
       tiers: '獎勵等級',
-      satisfaction: '客人滿意度'
+      directService: '一對一專屬服務'
     },
     contact: {
       title: '開始您的VIP之旅',
@@ -1104,7 +1104,7 @@ export const translations = {
         link: '隱私權政策',
         disclaimer: '李慧敏的獨立個人網站，並非永利度假村官方網站。'
       },
-      scrollTopAria: 'Vegas VIP Host - 返回頂部',
+      scrollTopAria: 'Vegas VIP Host Winnie Lee - 返回頂部',
       toggleMenuAria: '開啟或關閉選單',
       navAria: {
         services: 'VIP服務',
@@ -1134,7 +1134,7 @@ export const translations = {
       host: {
         years: '年卓越服務',
         rail: '拉斯維加斯永利 · VIP主管',
-        imageAlt: '拉斯維加斯大道夜景 — 永利VIP主管'
+        imageAlt: '永利及永利皇宮拉斯維加斯夜景 — 永利VIP主管'
       },
       experienceImageAlt: '拉斯維加斯永利豪華酒店外觀 - VIP體驗',
       breadcrumbBrand: '拉斯維加斯VIP主管',
@@ -1281,7 +1281,7 @@ export const translations = {
     },
     stats: {
       tiers: 'リワードティア',
-      satisfaction: 'ゲスト満足度'
+      directService: '1対1の個別サービス'
     },
     contact: {
       title: 'VIPジャーニーを始める',
@@ -1500,7 +1500,7 @@ export const translations = {
         link: 'プライバシーポリシー',
         disclaimer: 'ウィニー・リーの独立した個人ウェブサイトです。ウィン・リゾーツの公式ウェブサイトではありません。'
       },
-      scrollTopAria: 'Vegas VIP Host - ページトップへ',
+      scrollTopAria: 'Vegas VIP Host Winnie Lee - ページトップへ',
       toggleMenuAria: 'メニューの開閉',
       navAria: {
         services: 'VIPサービス',
@@ -1530,7 +1530,7 @@ export const translations = {
       host: {
         years: '年の実績',
         rail: 'ウィン・ラスベガス · VIPホスト',
-        imageAlt: 'ラスベガス・ストリップの夜景 — ウィンVIPホスト'
+        imageAlt: 'ウィン＆アンコール・ラスベガスの夜景 — ウィンVIPホスト'
       },
       experienceImageAlt: 'ウィン・ラスベガスの高級ホテル外観 - VIPエクスペリエンス',
       breadcrumbBrand: 'ラスベガスVIPホスト',

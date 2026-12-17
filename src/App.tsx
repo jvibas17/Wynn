@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Crown, Menu, X } from 'lucide-react';
-import wynnEncoreNight from '../Assets/wynn-encore-exterior-night.jpg';
 import { AnimatedSection } from './components/AnimatedSection';
 import { LanguageSwitch } from './components/LanguageSwitch';
 import { StatCard } from './components/StatCard';
@@ -48,7 +47,26 @@ function App() {
       {/* Header / Hero */}
       <header className="relative min-h-screen flex flex-col">
         <div className="absolute inset-0">
-          <img src={wynnEncoreNight} alt="" aria-hidden="true" width={1600} height={900} className="absolute inset-0 w-full h-full object-contain object-center opacity-50" />
+          <picture>
+            <source
+              type="image/webp"
+              srcSet="/images/wynn-encore-exterior-night-640.webp 640w, /images/wynn-encore-exterior-night-800.webp 800w, /images/wynn-encore-exterior-night-1600.webp 1600w"
+              sizes="100vw"
+            />
+            <img
+              src="/images/wynn-encore-exterior-night-1600.jpg"
+              srcSet="/images/wynn-encore-exterior-night-640.jpg 640w, /images/wynn-encore-exterior-night-800.jpg 800w, /images/wynn-encore-exterior-night-1600.jpg 1600w"
+              sizes="100vw"
+              alt=""
+              aria-hidden="true"
+              width={1600}
+              height={900}
+              {...({ fetchpriority: "high" } as Record<string, string>)}
+              loading="eager"
+              decoding="async"
+              className="absolute inset-0 w-full h-full object-contain object-center opacity-50"
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-b from-navy-950/90 via-transparent to-navy-950"></div>
           <div className="absolute inset-0 bg-gradient-to-r from-royal-500/10 via-transparent to-royal-500/10"></div>
         </div>
@@ -59,7 +77,7 @@ function App() {
               <button onClick={scrollToTop} className="flex items-center gap-3 group flex-shrink-0" aria-label={t('ui.scrollTopAria')}>
                 <span className="w-px h-7 sm:h-8 lg:h-10 bg-royal-500/60 group-hover:bg-royal-500 transition-colors duration-300 flex-shrink-0" />
                 <div className="flex flex-col leading-none">
-                  <span className="font-serif italic text-white text-lg sm:text-xl lg:text-2xl leading-none tracking-wide group-hover:text-royal-300 transition-colors duration-300 whitespace-nowrap">{BRAND.name}</span>
+                  <span className="font-serif italic text-white text-lg sm:text-xl lg:text-2xl leading-none tracking-wide group-hover:text-royal-300 transition-colors duration-300 whitespace-nowrap">{BRAND.name}</span>{' '}
                   <span className="text-[0.45rem] sm:text-[0.5rem] tracking-[0.32em] uppercase text-cream-100/60 group-hover:text-royal-300 transition-colors duration-300 mt-1">{BRAND.person}</span>
                 </div>
               </button>
@@ -163,7 +181,7 @@ function App() {
       {/* Host Profile */}
       <section className="py-12 sm:py-16 md:py-24 lg:py-32 xl:py-40 relative">
         <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1663425561986-3c67758d2c54?auto=format&fit=crop&w=1600&q=70')] bg-cover bg-center opacity-30 md:opacity-20"></div>
+          <div className="absolute inset-0 bg-[url('/images/wynn-encore-exterior-night-bg.webp')] bg-cover bg-center opacity-30 md:opacity-20"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-navy-950/90 to-navy-950/90"></div>
         </div>
         <div className="container mx-auto px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12 relative">
@@ -193,7 +211,7 @@ function App() {
         <div className="container mx-auto px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 md:gap-8 lg:gap-12">
             <AnimatedSection><StatCard number="4"text={t('stats.tiers')} /></AnimatedSection>
-            <AnimatedSection><StatCard number="100%" text={t('stats.satisfaction')} /></AnimatedSection>
+            <AnimatedSection><StatCard number="1:1" text={t('stats.directService')} /></AnimatedSection>
           </div>
         </div>
       </section>
