@@ -10,7 +10,7 @@ import { BRAND } from '../brand';
 
 const SITE = 'https://vegasviphost.net';
 const SITE_NAME = `${BRAND.name} - ${BRAND.person}`;
-const SHARE_IMAGE = 'https://images.unsplash.com/photo-1663425561986-3c67758d2c54?auto=format&fit=crop&w=1200&h=630&q=80';
+const SHARE_IMAGE = `${SITE}/og-image.jpg`;
 const PUBLISHED = '2026-05-12';
 
 const HREFLANG: Record<Language, string> = { en: 'en', zh: 'zh-CN', 'zh-tw': 'zh-TW', ja: 'ja' };

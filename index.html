@@ -23,10 +23,16 @@
     <!-- Per-page title, description, canonical, hreflang, Open Graph and structured data: src/seo/head.ts -->
     <!--app-head-->
 
-    <link rel="preconnect" href="https://images.unsplash.com">
+    <!-- Preload the hero (LCP) image -->
+    <link rel="preload" as="image" type="image/webp" href="/images/wynn-encore-exterior-night-800.webp" imagesrcset="/images/wynn-encore-exterior-night-640.webp 640w, /images/wynn-encore-exterior-night-800.webp 800w, /images/wynn-encore-exterior-night-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+
+    <!-- Google Fonts, loaded without blocking first paint -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=Montserrat:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=Montserrat:wght@300;400;500;600&display=swap" media="print" onload="this.media='all';this.onload=null">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=Montserrat:wght@300;400;500;600&display=swap">
+    </noscript>
   </head>
   <body>
     <div id="root"><!--app-html--></div>
